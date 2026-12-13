@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guias Bling · Lógica ERP</title>
+<meta name="description" content="Guias em PDF para usar o Bling no dia a dia: cadastros e estoque, vendas e compras, notas fiscais, financeiro e conciliação.">
+<meta name="theme-color" content="#0b1512">
+<meta property="og:title" content="Guias Bling · Lógica ERP">
+<meta property="og:description" content="Guias em PDF, passo a passo, para usar o Bling no dia a dia. A partir de R$ 15.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@300;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b1512; --card: #13201c; --card2: #182a24; --line: #25372f;
+    --neon: #06f881; --green: #0bbf66; --text: #eef3f1; --muted: #a7b4af; --dim: #7d8b86;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.5;
+    background-image: radial-gradient(ellipse 120% 50% at 50% -10%, rgba(6,248,129,.16), transparent 60%);
+    background-repeat: no-repeat;
+  }
+  main { max-width: 480px; margin: 0 auto; padding: 32px 18px calc(32px + env(safe-area-inset-bottom)); }
+  h1, h2, h3, .price, .pill { font-family: Poppins, Inter, system-ui, sans-serif; }
+  a { color: inherit; }
+
+  header { text-align: center; margin-bottom: 28px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+  .brand img { height: 46px; width: auto; }
+  .brand span { font-family: Poppins, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: .3px; }
+  h1 { font-weight: 300; font-size: 32px; line-height: 1.1; margin: 22px 0 10px; }
+  h1 b { font-weight: 700; color: var(--neon); }
+  .lead { color: var(--muted); margin: 0 auto; max-width: 360px; font-size: 15px; }
+  .checks { list-style: none; padding: 0; margin: 16px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+  .checks li::before { content: "✓ "; color: var(--neon); font-weight: 700; }
+
+  section { margin-top: 30px; }
+  h2 { font-size: 13px; font-weight: 600; letter-spacing: 1.4px; text-transform: uppercase; color: var(--neon); margin: 0 0 12px 2px; }
+
+  .card {
+    display: block; text-decoration: none; background: var(--card); border: 1px solid var(--line);
+    border-radius: 16px; padding: 16px 16px 14px; margin-bottom: 12px;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .card:hover, .card:focus-visible { border-color: var(--green); }
+  .card:active { transform: scale(.985); }
+  .card:focus-visible { outline: 2px solid var(--neon); outline-offset: 2px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .pill { font-size: 12px; font-weight: 600; color: var(--neon); border: 1px solid rgba(6,248,129,.55); border-radius: 999px; padding: 2px 10px; white-space: nowrap; }
+  .price { font-weight: 700; font-size: 20px; white-space: nowrap; }
+  .price small { font-size: 12px; font-weight: 600; color: var(--muted); margin-right: 2px; }
+  h3 { font-size: 19px; font-weight: 600; line-height: 1.25; margin: 10px 0 4px; }
+  .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .meta { margin-top: 8px !important; font-size: 13px !important; color: var(--dim) !important; }
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 14px;
+    min-height: 48px; border-radius: 12px; font-weight: 600; font-size: 15.5px;
+    background: transparent; color: var(--text); border: 1px solid #3a5148;
+  }
+  .cta::after { content: "→"; font-size: 18px; line-height: 1; }
+
+  .kit { background: linear-gradient(160deg, #173a2a 0%, var(--card2) 55%); border-color: rgba(6,248,129,.45); }
+  .kit .cta { background: var(--neon); color: #062015; border-color: var(--neon); }
+  .save { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: #062015; background: var(--neon); border-radius: 6px; padding: 1px 8px; }
+
+  footer { margin-top: 34px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 12.5px; text-align: center; }
+  footer p { margin: 0 0 8px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="https://www.instagram.com/logica.erp.br/" aria-label="Lógica ERP no Instagram">
+      <img src="logo.png" alt="" width="33" height="46">
+      <span>LÓGICA ERP</span>
+    </a>
+    <h1>Guias <b>Bling</b></h1>
+    <p class="lead">Guias em PDF, passo a passo, para usar o Bling no dia a dia. Escolha o seu e finalize a compra na Kiwify.</p>
+    <ul class="checks">
+      <li>PDF com esquemas de tela</li>
+      <li>Checklist de rotina</li>
+      <li>Conferido na Central de Ajuda</li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="s-op">
+    <h2 id="s-op">Cadastros, estoque, vendas e compras</h2>
+
+    <a class="card kit" href="https://pay.kiwify.com.br/P5eGD7e?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Kit Vol. 1 + Vol. 2</span><span class="price"><small>R$</small>25</span></div>
+      <h3>Os dois guias da operação</h3>
+      <p>Do cadastro do produto ao pedido de venda e de compra.</p>
+      <span class="save">Economize R$ 5</span>
+      <span class="cta">Comprar o kit</span>
+    </a>
+
+    <a class="card" href="https://pay.kiwify.com.br/13rumDV?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Volume 1</span><span class="price"><small>R$</small>15</span></div>
+      <h3>Cadastros e Estoque</h3>
+      <p>Produtos, clientes e fornecedores bem cadastrados e um estoque que bate.</p>
+      <p class="meta">33 páginas</p>
+      <span class="cta">Comprar o Vol. 1</span>
+    </a>
+
+    <a class="card" href="https://pay.kiwify.com.br/LpehaiO?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Volume 2</span><span class="price"><small>R$</small>15</span></div>
+      <h3>Vendas e Compras</h3>
+      <p>Pedidos de venda e de compra no Bling, do começo ao fim.</p>
+      <p class="meta">30 páginas</p>
+      <span class="cta">Comprar o Vol. 2</span>
+    </a>
+  </section>
+
+  <section aria-labelledby="s-fin">
+    <h2 id="s-fin">Notas fiscais e financeiro</h2>
+
+    <a class="card kit" href="https://pay.kiwify.com.br/tTybYr5?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Kit Vol. 3 + Vol. 4</span><span class="price"><small>R$</small>25</span></div>
+      <h3>Da nota ao caixa</h3>
+      <p>Emissão de notas fiscais, contas, conciliação e DRE.</p>
+      <span class="save">Economize R$ 5</span>
+      <span class="cta">Comprar o kit</span>
+    </a>
+
+    <a class="card" href="https://pay.kiwify.com.br/KulHdAz?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Volume 3</span><span class="price"><small>R$</small>15</span></div>
+      <h3>Notas Fiscais</h3>
+      <p>Nota rejeitada? Erro em nota já autorizada? Da natureza de operação ao XML, passo a passo.</p>
+      <p class="meta">34 páginas · 12 capítulos</p>
+      <span class="cta">Comprar o Vol. 3</span>
+    </a>
+
+    <a class="card" href="https://pay.kiwify.com.br/JgrU4Zv?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
+      <div class="top"><span class="pill">Volume 4</span><span class="price"><small>R$</small>15</span></div>
+      <h3>Financeiro e Conciliação</h3>
+      <p>Saldo que não bate com o banco? Das contas e formas de pagamento à conciliação e ao DRE.</p>
+      <p class="meta">28 páginas · 12 capítulos</p>
+      <span class="cta">Comprar o Vol. 4</span>
+    </a>
+  </section>
+
+  <footer>
+    <p>Pagamento seguro pela Kiwify. Depois da compra, o acesso ao PDF chega no seu e-mail.</p>
+    <p>Material independente, sem vínculo com a Bling. Regras conferidas na Central de Ajuda oficial em dez/2026.</p>
+    <p>por Pedro Bagarini · <a href="https://www.instagram.com/logica.erp.br/">@logica.erp.br</a></p>
+  </footer>
+</main>
+</body>
+</html>
