@@ -9,7 +9,9 @@
 <meta property="og:title" content="Guias Bling · Lógica ERP">
 <meta property="og:description" content="Guias práticos em PDF, passo a passo, para usar o Bling no dia a dia. A partir de R$ 15.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="og.jpg">
+<meta property="og:image" content="https://logicaerp.vercel.app/og.jpg">
+<meta property="og:url" content="https://logicaerp.vercel.app/">
+<link rel="canonical" href="https://logicaerp.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -50,11 +52,11 @@
   .brand img { height: 34px; width: auto; }
   .brand span { font-family: Poppins, sans-serif; font-weight: 600; font-size: 17px; }
   .brand span b { color: var(--neon); font-weight: 600; }
-  .hero-grid { position: relative; z-index: 1; display: grid; gap: 26px; margin-top: 30px; }
+  .hero-grid { position: relative; z-index: 1; display: grid; gap: 18px; margin-top: 24px; }
   .kicker { color: var(--neon); font-size: 14px; font-weight: 500; margin: 0 0 6px; }
   h1 { font-weight: 300; font-size: clamp(34px, 9vw, 50px); line-height: 1.06; margin: 0 0 14px; letter-spacing: -.5px; }
   h1 b { font-weight: 700; color: var(--neon); }
-  .lead { color: var(--muted); margin: 0 0 18px; max-width: 440px; }
+  .lead { color: var(--muted); margin: 0 0 16px; max-width: 440px; font-size: 15px; }
   .chips { list-style: none; margin: 0 0 22px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
   .chips li { font-size: 13px; color: var(--text); background: rgba(255,255,255,.05); border: 1px solid var(--line2); border-radius: 999px; padding: 5px 11px; }
   .chips li::before { content: "✓"; color: var(--neon); font-weight: 700; margin-right: 6px; }
@@ -66,7 +68,7 @@
   .jump a b { display: block; color: var(--text); font-family: Poppins, sans-serif; font-weight: 600; font-size: 14.5px; margin-top: 2px; }
   .jump a:hover { border-color: var(--green); }
 
-  .fan { position: relative; height: 200px; max-width: 420px; margin: 4px auto 0; width: 100%; }
+  .fan { position: relative; height: 180px; max-width: 360px; margin: 4px auto 0; width: 100%; }
   .fan img {
     position: absolute; bottom: 0; width: 36%; border-radius: 6px;
     box-shadow: 0 18px 40px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.06);
@@ -108,9 +110,10 @@
   .vol img { border-radius: 6px; aspect-ratio: 420 / 594; object-fit: cover; box-shadow: 0 8px 20px rgba(0,0,0,.4); }
   .vol .tag { margin-top: 12px; font-size: 12px; font-weight: 600; color: var(--neon); letter-spacing: .4px; text-transform: uppercase; }
   .vol h3 { font-size: 16px; font-weight: 600; margin: 2px 0 6px; line-height: 1.25; }
-  .vol ul { list-style: none; margin: 0 0 10px; padding: 0; font-size: 13px; color: var(--muted); line-height: 1.4; flex: 1; }
+  .vol ul { list-style: none; margin: 0 0 10px; padding: 0; font-size: 12.5px; color: var(--muted); line-height: 1.4; flex: 1; }
   .vol li { padding-left: 13px; position: relative; margin-bottom: 3px; }
   .vol li::before { content: ""; position: absolute; left: 0; top: .5em; width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+  .vol .meta span { white-space: nowrap; }
   .vol .meta { font-size: 12px; color: var(--dim); margin-bottom: 10px; }
 
   .price { font-family: Poppins, sans-serif; font-weight: 700; font-size: 24px; line-height: 1; white-space: nowrap; }
@@ -154,11 +157,17 @@
     .hero { padding: 34px 0 46px; }
     .hero::after { width: 320px; height: 320px; right: -110px; top: -120px; border-width: 34px; }
     .hero-grid { grid-template-columns: 1.05fr 1fr; align-items: center; margin-top: 40px; }
-    .fan { height: 300px; }
+    .fan { height: 300px; max-width: 420px; }
     .series-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
     .kit { grid-template-columns: 130px 1fr; }
     .twocol { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .twocol .block { margin-top: 38px; }
+  }
+  @media (max-width: 400px) {
+    .kit { grid-template-columns: 96px 1fr; gap: 14px; }
+    .stack { height: 128px; }
+    .stack img { width: 68px; }
+    .kit h3 { font-size: 17px; }
   }
   @media (max-width: 359px) {
     .vols { grid-template-columns: 1fr; }
@@ -222,7 +231,7 @@
           <span class="tag">Volume 1</span>
           <h3>Cadastros e Estoque</h3>
           <ul><li>Produtos, variações e kits</li><li>Depósitos e lançamentos</li><li>Lote, validade e checklist</li></ul>
-          <div class="meta">33 páginas · 12 capítulos</div>
+          <div class="meta"><span>33 páginas</span> · <span>12 capítulos</span></div>
           <div class="buy"><span class="price"><small>R$</small>15</span><span class="btn">Comprar</span></div>
         </a>
         <a class="vol" href="https://pay.kiwify.com.br/LpehaiO?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
@@ -230,7 +239,7 @@
           <span class="tag">Volume 2</span>
           <h3>Vendas e Compras</h3>
           <ul><li>Propostas e pedidos de venda</li><li>NF-e e Frente de Caixa</li><li>Compras e XML de entrada</li></ul>
-          <div class="meta">30 páginas · 12 capítulos</div>
+          <div class="meta"><span>30 páginas</span> · <span>12 capítulos</span></div>
           <div class="buy"><span class="price"><small>R$</small>15</span><span class="btn">Comprar</span></div>
         </a>
       </div>
@@ -244,8 +253,8 @@
         <span class="ribbon">Kit: economize R$ 5</span>
         <div class="stack" aria-hidden="true"><img src="vol3.webp" alt="" width="420" height="594"><img src="vol4.webp" alt="" width="420" height="594"></div>
         <div>
-          <h3>Kit Vol. 3 + Vol. 4<br>Da nota ao caixa</h3>
-          <p>Notas fiscais, contas, conciliação e DRE. 62 páginas no total.</p>
+          <h3>Kit Vol. 3 + Vol. 4</h3>
+          <p>Da nota ao caixa: notas fiscais, contas, conciliação e DRE. 62 páginas no total.</p>
         </div>
         <div class="buy"><span class="price"><s>R$ 30</s><small>R$</small>25</span><span class="btn">Quero o kit</span></div>
       </a>
@@ -256,7 +265,7 @@
           <span class="tag">Volume 3</span>
           <h3>Notas Fiscais</h3>
           <ul><li>Certificado e natureza de operação</li><li>Rejeição: corrigir e reenviar</li><li>Devoluções, NFC-e e XML</li></ul>
-          <div class="meta">34 páginas · 12 capítulos</div>
+          <div class="meta"><span>34 páginas</span> · <span>12 capítulos</span></div>
           <div class="buy"><span class="price"><small>R$</small>15</span><span class="btn">Comprar</span></div>
         </a>
         <a class="vol" href="https://pay.kiwify.com.br/JgrU4Zv?utm_source=instagram&amp;utm_medium=bio&amp;utm_campaign=guias-bling">
@@ -264,7 +273,7 @@
           <span class="tag">Volume 4</span>
           <h3>Financeiro e Conciliação</h3>
           <ul><li>Contas a pagar e a receber</li><li>Conciliação bancária</li><li>Taxas, boletos e DRE</li></ul>
-          <div class="meta">28 páginas · 12 capítulos</div>
+          <div class="meta"><span>28 páginas</span> · <span>12 capítulos</span></div>
           <div class="buy"><span class="price"><small>R$</small>15</span><span class="btn">Comprar</span></div>
         </a>
       </div>
